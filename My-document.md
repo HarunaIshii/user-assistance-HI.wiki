@@ -6,3 +6,5 @@ What I need to tell you in this page is...
 ---|---|---
 |topic 1|topic 2|topic 3|
 |description 1|description 2|description 3|
+
+![metronome](https://github.com/HarunaIshii/user-assistance-HI/blob/main/metronome.gif)
