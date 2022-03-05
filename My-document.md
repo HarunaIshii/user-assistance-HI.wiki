@@ -1,3 +1,8 @@
 # Main topic of this page
-## Fantastic sub-title
+## Sub-title
 What I need to tell you in this page is...
+
+|col 1|col 2|col 3|
+---|---|---
+|topic 1|topic 2|topic 3|
+|description 1|description 2|description 3|
